@@ -1,0 +1,578 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Stackly Real Estate</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header>
+    <div class="logo">Stackly</div>
+
+    <nav class="desktop-nav">
+      <a href="404page.html">Home</a>
+      <a href="404page.html">Listing</a>
+      <a href="404page.html">Pages</a>
+      <a href="404page.html">Blog</a>
+      <a href="404page.html">Contact</a>
+ <a href="404page.html" class="btn-primary">Add Property</a>
+
+    </nav>
+
+    <!-- HAMBURGER -->
+    <div class="hamburger" onclick="openMenu()">
+      ☰
+    </div>
+  </header>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobileMenu">
+    <span class="close-btn" onclick="closeMenu()">✕</span>
+
+    <a href="404page.html">Home</a>
+    <a href="404page.html">Listing</a>
+    <a href="404page.html">Pages</a>
+    <a href="404page.html">Blog</a>
+    <a href="404page.html">Contact</a>
+
+    <a href="404page.html" class="btn-primary mobile-btn">Add Property</a>
+
+  </div>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="overlay"></div>
+
+    <div class="hero-content">
+      <h1>Search Luxury Homes</h1>
+      <p>Thousands of luxury home enthusiasts visit our website.</p>
+
+      <div class="search-box">
+        <select>
+          <option>For Sale</option>
+          <option>For Rent</option>
+        </select>
+
+        <input type="text" placeholder="Place, neighborhood or agent...">
+ <a href="404page.html" class="btn-primary">Search</a>
+
+      </div>
+    </div>
+  </section>
+
+
+
+
+  <section class="property-types">
+  <h2>Try Searching For</h2>
+  <p>Thousands of luxury home enthusiasts just like you have found their dream home</p>
+
+  <div class="types-grid">
+
+    <!-- 1 -->
+    <div class="type-card">
+      <div class="icon">
+        <img src="assets/images/p1 (1).webp" alt="Apartment">
+      </div>
+      <h3>Apartment</h3>
+      <span>234 Property</span>
+    </div>
+
+    <!-- 2 -->
+    <div class="type-card">
+      <div class="icon">
+        <img src="assets/images/p2 (1).webp" alt="Villa">
+      </div>
+      <h3>Villa</h3>
+      <span>234 Property</span>
+    </div>
+
+    <!-- 3 -->
+    <div class="type-card ">
+      <div class="icon">
+        <img src="assets/images/p6.webp" alt="Studio">
+      </div>
+      <h3>Studio</h3>
+      <span>234 Property</span>
+    </div>
+
+    <!-- 4 -->
+    <div class="type-card">
+      <div class="icon">
+        <img src="assets/images/p4 (1).webp" alt="Office">
+      </div>
+      <h3>Office</h3>
+      <span>234 Property</span>
+    </div>
+
+    <!-- 5 -->
+    <div class="type-card">
+      <div class="icon">
+        <img src="assets/images/p5 (1).webp" alt="Townhouse">
+      </div>
+      <h3>Townhouse</h3>
+      <span>234 Property</span>
+    </div>
+
+    <!-- 6 -->
+    <div class="type-card">
+      <div class="icon">
+        <img src="assets/images/p3 (1).webp" alt="Commercial">
+      </div>
+      <h3>Commercial</h3>
+      <span>234 Property</span>
+    </div>
+
+  </div>
+</section>
+
+
+
+
+<section class="listings">
+  <h2>Today’s Luxury Listings</h2>
+  <p>Thousands of luxury home enthusiasts just like you visit our website.</p>
+
+  <div class="listing-grid">
+
+    <!-- CARD 1 -->
+    <div class="listing-card">
+      <div class="image-box">
+        <img src="assets/images/h1 (2).webp" alt="">
+        <span class="badge featured">Featured</span>
+        <span class="badge sale">For Sale</span>
+      </div>
+      <div class="content">
+        <h3>Elegant studio flat</h3>
+        <p class="location">📍 102 Ingraham St, Brooklyn, NY 11237</p>
+        <p class="details">3 Beds • 3 Baths • 4,043 Sqft</p>
+        <div class="bottom">
+          <span class="price">$8,600</span>
+         <a href="404page.html" class="btn-outline">Details</a>
+
+        </div>
+      </div>
+    </div>
+
+    <!-- CARD 2 -->
+    <div class="listing-card">
+      <div class="image-box">
+        <img src="assets/images/h2 (3).webp" alt="">
+        <span class="badge featured">Featured</span>
+        <span class="badge sale">For Sale</span>
+      </div>
+      <div class="content">
+        <h3>Luxury Family House</h3>
+        <p class="location">📍 55 Main Street, Miami, FL</p>
+        <p class="details">4 Beds • 2 Baths • 3,200 Sqft</p>
+        <div class="bottom">
+          <span class="price">$12,500</span>
+   <a href="404page.html" class="btn-outline">Details</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- CARD 3 -->
+    <div class="listing-card">
+      <div class="image-box">
+        <img src="assets/images/h3 (1).webp" alt="">
+        <span class="badge featured">Featured</span>
+        <span class="badge sale">For Sale</span>
+      </div>
+      <div class="content">
+        <h3>Modern Apartment</h3>
+        <p class="location">📍 78 Park Ave, New York</p>
+        <p class="details">2 Beds • 2 Baths • 1,850 Sqft</p>
+        <div class="bottom">
+          <span class="price">$6,300</span>
+     <a href="404page.html" class="btn-outline">Details</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- CARD 4 -->
+    <div class="listing-card">
+      <div class="image-box">
+        <img src="assets/images/h4 (1).webp" alt="">
+        <span class="badge featured">Featured</span>
+        <span class="badge sale">For Sale</span>
+      </div>
+      <div class="content">
+        <h3>Classic Wooden House</h3>
+        <p class="location">📍 21 Green Valley, Texas</p>
+        <p class="details">3 Beds • 3 Baths • 2,500 Sqft</p>
+        <div class="bottom">
+          <span class="price">$9,900</span>
+           <a href="404page.html" class="btn-outline">Details</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- CARD 5 -->
+    <div class="listing-card">
+      <div class="image-box">
+        <img src="assets/images/h5 (1).webp" alt="">
+        <span class="badge featured">Featured</span>
+        <span class="badge sale">For Sale</span>
+      </div>
+      <div class="content">
+        <h3>Premium City View Flat</h3>
+        <p class="location">📍 88 Sunset Blvd, LA</p>
+        <p class="details">3 Beds • 2 Baths • 2,100 Sqft</p>
+        <div class="bottom">
+          <span class="price">$10,200</span>
+        <a href="404page.html" class="btn-outline">Details</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- CARD 6 -->
+    <div class="listing-card">
+      <div class="image-box">
+        <img src="assets/images/h6 (1).webp" alt="">
+        <span class="badge featured">Featured</span>
+        <span class="badge sale">For Sale</span>
+      </div>
+      <div class="content">
+        <h3>Luxury Beach Villa</h3>
+        <p class="location">📍 Palm Beach, California</p>
+        <p class="details">5 Beds • 4 Baths • 5,400 Sqft</p>
+        <div class="bottom">
+          <span class="price">$18,000</span>
+      <a href="404page.html" class="btn-outline">Details</a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+
+
+<section class="loan-section">
+
+  <div class="loan-container">
+
+    <!-- LEFT SIDE -->
+    <div class="loan-content">
+
+      <h2>Do you need a home loan?<br>Get pre-approved</h2>
+      <p class="subtitle">
+        Find a lender who can offer competitive mortgage rates and help you with pre-approval.
+      </p>
+
+      <div class="loan-form">
+
+        <div class="form-group">
+          <label>Total Amount</label>
+          <input type="text" placeholder="1000">
+        </div>
+
+        <div class="form-group">
+          <label>Down Payment</label>
+          <input type="text" placeholder="2000">
+        </div>
+
+        <div class="form-group">
+          <label>Interest Rate</label>
+          <input type="text" placeholder="0">
+        </div>
+
+        <div class="form-group">
+          <label>Amortization Period (months)</label>
+          <select>
+            <option>Select amortization period</option>
+            <option>12 Months</option>
+            <option>24 Months</option>
+            <option>36 Months</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label>Property Tax</label>
+          <input type="text" placeholder="$3000">
+        </div>
+
+        <div class="form-group">
+          <label>Home Insurance</label>
+          <input type="text" placeholder="$3000">
+        </div>
+
+      </div>
+
+      <p class="result">
+        Your estimated monthly payment: <span>$8000</span>
+      </p>
+
+    <div class="buttons">
+  <a href="404page.html" class="btn-primary">Calculate now</a>
+  <a href="404page.html" class="btn-outline">Start over</a>
+</div>
+
+
+    </div>
+
+    <!-- RIGHT SIDE IMAGE -->
+    <div class="loan-image">
+      <img src="assets/images/h7.webp" alt="Loan Image">
+    </div>
+
+  </div>
+
+</section>
+
+
+
+
+
+<section class="discover">
+
+  <div class="container">
+
+    <h2>Discover how Stackly can help you</h2>
+    <p class="subtitle">
+      At Stackly Real Estate, we make buying, selling, and investing in property simple, transparent, and stress-free.
+    </p>
+
+    <!-- Toggle Buttons -->
+    <div class="toggle-buttons">
+      <button class="toggle active">Buying</button>
+      <button class="toggle">Renting</button>
+      <button class="toggle">Selling</button>
+    </div>
+
+    <div class="discover-grid">
+
+      <!-- CARD 1 -->
+      <div class="discover-card">
+        <div class="icon">
+          <svg viewBox="0 0 64 64">
+            <path d="M10 30 L32 12 L54 30 V52 H10 Z"
+              fill="none" stroke="currentColor" stroke-width="2"/>
+            <circle cx="30" cy="34" r="8"
+              fill="none" stroke="#f1913d" stroke-width="2"/>
+            <line x1="36" y1="40" x2="44" y2="48"
+              stroke="#f1913d" stroke-width="2"/>
+          </svg>
+        </div>
+
+        <h3>Find Your Perfect Property</h3>
+        <p>
+          Browse verified listings, explore detailed property insights,
+          and discover homes that match your lifestyle and budget.
+        </p>
+
+        <button class="btn-outline">Explore Listings</button>
+      </div>
+
+      <!-- CARD 2 -->
+      <div class="discover-card">
+        <div class="icon">
+          <svg viewBox="0 0 64 64">
+            <path d="M10 30 L32 12 L54 30 V52 H10 Z"
+              fill="none" stroke="currentColor" stroke-width="2"/>
+            <circle cx="32" cy="36" r="10"
+              fill="none" stroke="#f1913d" stroke-width="2"/>
+            <text x="29" y="41" font-size="14"
+              fill="#f1913d">$</text>
+          </svg>
+        </div>
+
+        <h3>Smart Financial Planning</h3>
+        <p>
+          Use our advanced mortgage tools and cost estimators
+          to understand monthly payments and make confident decisions.
+        </p>
+
+        <button class="btn-outline">Calculate Now</button>
+      </div>
+
+      <!-- CARD 3 -->
+      <div class="discover-card">
+        <div class="icon">
+          <svg viewBox="0 0 64 64">
+            <path d="M10 30 L32 12 L54 30 V52 H10 Z"
+              fill="none" stroke="currentColor" stroke-width="2"/>
+            <polyline points="22,40 28,34 34,38 42,28"
+              fill="none" stroke="#f1913d" stroke-width="2"/>
+          </svg>
+        </div>
+
+        <h3>Expert Guidance & Support</h3>
+        <p>
+          Our experienced real estate advisors guide you
+          through negotiations, documentation, and closing with confidence.
+        </p>
+
+        <button class="btn-outline">Talk to an Expert</button>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+
+
+
+
+
+<section class="cta-section">
+
+  <div class="cta-container">
+
+    <!-- LEFT CONTENT -->
+    <div class="cta-content">
+      <h2>Are You Selling Or<br>Renting Your Property?</h2>
+
+      <p>
+        At Stackly Real Estate, we connect you with serious buyers and
+        qualified tenants faster through smart marketing and expert guidance.
+      </p>
+
+    <a href="404page.html" class="btn-primary">Request your free appraisal</a>
+
+    </div>
+
+    <!-- RIGHT IMAGE -->
+    <div class="cta-image">
+      <img src="assets/images/gay.webp" alt="Agent Image">
+    </div>
+
+  </div>
+
+</section>
+
+
+
+
+
+
+<footer class="footer">
+
+  <!-- TOP CONTACT BAR -->
+  <div class="footer-top">
+    <div class="footer-logo">
+      <span class="logo-icon">📍</span>
+      <h3>STACKLY <span>REAL ESTATE</span></h3>
+    </div>
+
+    <div class="footer-contact">
+      <div class="contact-box">
+        <span>📞</span>
+        <div>
+          <small>Call us</small>
+          <p>+91 98765 43210</p>
+        </div>
+      </div>
+
+      <div class="contact-box">
+        <span>✉️</span>
+        <div>
+          <small>Need help?</small>
+          <p>support@stacklyestate.com</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- MAIN FOOTER -->
+  <div class="footer-main">
+
+    <!-- About -->
+    <div class="footer-col">
+      <h4>About us</h4>
+      <a href="404page.html">Contact</a>
+      <a href="404page.html">Why choose us?</a>
+      <a href="404page.html">Customer reviews</a>
+      <a href="404page.html">Our team</a>
+      <a href="404page.html">Careers</a>
+      <a href="404page.html">Work with us</a>
+    </div>
+
+    <!-- Properties -->
+    <div class="footer-col">
+      <h4>Popular properties</h4>
+      <a href="404page.html">#Penthouses</a>
+      <a href="404page.html">#Villa</a>
+      <a href="404page.html">#Smart home</a>
+      <a href="404page.html">#Apartments</a>
+      <a href="404page.html">#Office</a>
+      <a href="404page.html">#Bungalow</a>
+    </div>
+
+    <!-- Quick Links -->
+    <div class="footer-col">
+      <h4>Quick links</h4>
+      <a href="404page.html">Terms of use</a>
+      <a href="404page.html">Privacy policy</a>
+      <a href="404page.html">Our services</a>
+      <a href="404page.html">Contact support</a>
+      <a href="404page.html">Pricing plans</a>
+      <a href="404page.html">FAQs</a>
+    </div>
+
+    <!-- Newsletter -->
+    <div class="footer-col newsletter">
+      <h4>Newsletter</h4>
+      <p>Subscribe to receive latest property updates</p>
+
+      <input type="email" placeholder="Your email address">
+      <button class="subscribe-btn">Subscribe</button>
+
+      <label class="agree">
+        <input type="checkbox"> I agree to terms & conditions
+      </label>
+    </div>
+
+  </div>
+
+
+  <!-- BOTTOM -->
+  <div class="footer-bottom">
+    <p>© 2026 STACKLY REAL ESTATE. All Rights Reserved.</p>
+
+    <div class="socials">
+
+  <a href="404page.html" class="social-icon">
+    <!-- Facebook -->
+    <svg viewBox="0 0 24 24">
+      <path d="M14 9h3V6h-3c-2.2 0-4 1.8-4 4v2H8v3h2v7h3v-7h3l1-3h-4v-2c0-.6.4-1 1-1z"/>
+    </svg>
+  </a>
+
+  <a href="404page.html" class="social-icon">
+    <!-- X / Twitter -->
+    <svg viewBox="0 0 24 24">
+      <path d="M4 4l7 8-7 8h3l6-7 6 7h3l-7-8 7-8h-3l-6 7-6-7z"/>
+    </svg>
+  </a>
+
+  <a href="404page.html" class="social-icon">
+    <!-- LinkedIn -->
+    <svg viewBox="0 0 24 24">
+      <path d="M6 9H3v12h3V9zm-1.5-6A1.5 1.5 0 003 4.5 1.5 1.5 0 004.5 6 1.5 1.5 0 006 4.5 1.5 1.5 0 004.5 3zM21 21h-3v-6c0-1.4-.6-2-1.7-2-1 0-1.6.7-1.6 2v6h-3V9h3v1.7c.4-.8 1.4-1.7 3-1.7 2.2 0 3.3 1.4 3.3 4.2V21z"/>
+    </svg>
+  </a>
+
+  <a href="404page.html" class="social-icon">
+    <!-- Instagram -->
+    <svg viewBox="0 0 24 24">
+      <path d="M7 2C4.2 2 2 4.2 2 7v10c0 2.8 2.2 5 5 5h10c2.8 0 5-2.2 5-5V7c0-2.8-2.2-5-5-5H7zm5 5a5 5 0 110 10 5 5 0 010-10zm6.5-.8a1.3 1.3 0 11-2.6 0 1.3 1.3 0 012.6 0zM12 9a3 3 0 100 6 3 3 0 000-6z"/>
+    </svg>
+  </a>
+
+</div>
+
+</footer>
+
+
+
+<script src="main.js"></script>
+</body>
+</html>
